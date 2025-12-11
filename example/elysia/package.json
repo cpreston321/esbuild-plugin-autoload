@@ -9,6 +9,7 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "elysia": "^1.2.9"
+    "elysia": "^1.2.9",
+    "elysia-autoload": "latest"
   }
 }
